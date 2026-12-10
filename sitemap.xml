@@ -26,6 +26,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://erosionbjj-web.alexcruzkeops.workers.dev/noticias/chiesa-burns-ufc-bjj-15/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://erosionbjj-web.alexcruzkeops.workers.dev/noticias/ufc-bjj-14-tackett-levern-titulos/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
